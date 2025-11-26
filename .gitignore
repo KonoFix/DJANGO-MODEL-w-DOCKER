@@ -1,0 +1,13 @@
+# Environment files and passwords
+.env
+.DS_Store
+
+# Local archives and cache files
+__pycache__/
+*.py[cod]
+db.sqlite3
+
+# Virtual environments
+djangoenv/
+venv/
+env/
